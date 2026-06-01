@@ -1,0 +1,351 @@
+================================================================
+           LOS SANTOS POLICE DEPARTMENT
+                   BASIC +
+          Standard Operating Procedures
+       Kluczowe zasady funkcjonowania jednostki
+================================================================
+     https://lspd.zimon.dev  |  Kompendium LSPD
+================================================================
+
+
+================================================================
+  ZASADY OGÓLNE SOP
+================================================================
+
+- Każdy funkcjonariusz ma OBOWIĄZEK okazywać szacunek wobec
+  innych, w szczególności dla funkcjonariuszy wyższych stopniem.
+
+- Code 0 jest najważniejszym kodem radiowym. W momencie gdy
+  pada ten meldunek – reagujesz NATYCHMIAST. Liczy się każda
+  sekunda w trosce o życie funkcjonariusza.
+
+- Będąc na służbie reprezentujesz cały departament. Dbaj
+  o swoją dobrą opinię jak i kolegów z pracy.
+
+- Zachowaj kulturę osobistą w wypowiedziach – jesteś
+  funkcjonariuszem, masz świecić przykładem.
+
+- Pamiętaj o schludnym wizerunku podczas pełnienia czynności
+  służbowych.
+
+- Jako funkcjonariusz egzekwujesz prawo wobec innych, jednak
+  samemu nie zapominaj o jego przestrzeganiu.
+
+- Prezencja jest najważniejsza. Najmniejsze szczegóły, takie
+  jak dobrze wyprasowany mundur, mogą zadecydować o Twoim
+  dalszym losie.
+
+- Na służbie nie wszystko jest czarne i białe – zazwyczaj jest
+  szare. Każda interwencja jest inna. Podchodź do wszystkiego
+  indywidualnie, nie popadaj w rutynę.
+
+
+================================================================
+  SUPERVISOR (SV)
+================================================================
+
+SuperVisor – osoba dowodząca akcją. Do roli SV powinien
+wyznaczać funkcjonariuszy PWC lub starszy stopniem.
+
+Obowiązki Supervisora:
+  - Wyznaczenie negocjatora oraz decydowanie o akceptacji żądań
+  - Wyznaczenie osób do zabezpieczenia miejsca zdarzenia
+    oraz przeszukania terenu
+  - Wezwanie jednostek medycznych (jeśli potrzeba)
+  - Ustalenie kolejności w pościgu (jeśli potrzeba)
+  - Wyznaczenie jednostek przejmujących zakładników
+  - Informowanie jednostek o rozmieszczeniu podczas pościgu
+    bądź zasadzki
+  - Dbałość o pewność i czytelność rozkazów
+  - Uzupełnienie ewidencji (lista poszukiwanych) w razie ucieczki
+  - Stworzenie interwencji na Dispatchu (jeśli potrzeba)
+  - Przestrzeganie odpowiedniej ilości funkcjonariuszy
+    biorących udział w interwencji
+  - Stworzenie raportu w tablecie po zakończeniu interwencji
+
+
+================================================================
+  KODY STOPNIA PIERWSZEGO (Kody 10-xx)
+================================================================
+
+Kod     | Znaczenie
+--------|----------------------------------------------------
+10-0    | Uwaga! Oczy dookoła głowy
+10-1    | Do wszystkich jednostek
+10-2    | Potwierdzam
+10-3    | Odmawiam
+10-4    | Przyjąłem / Zrozumiałem
+10-9    | Powtórz
+10-12   | Teren czysty
+10-13a  | Ranny funkcjonariusz – w wyniku udziału osób trzecich
+10-13b  | Ranny funkcjonariusz – w wyniku nieszczęśliwego wypadku
+10-20   | Lokalizacja
+10-22   | Zlekceważyć poprzedni komunikat
+10-23   | Dojechałem na miejsce
+10-30   | Handel narkotykami lub innym towarem nielegalnym
+10-31   | Zagrożenie odbiciem konwoju
+10-35   | Kradzież pojazdu z nadajnikiem
+10-37   | Kradzież pojazdu
+10-38   | Zatrzymanie drogowe
+10-40   | Cichy podjazd
+10-50   | Wypadek / kolizja (najczęściej podczas pościgu)
+10-71   | Padły strzały
+10-76   | W drodze / reaguje
+10-78   | Potrzebne wsparcie
+10-80   | Rozpoczęcie pościgu / pościg w toku
+10-81   | Pościg zakończony powodzeniem
+10-82   | Pościg zakończony niepowodzeniem
+10-83   | Pościg wznowiony
+10-90   | Aktywowano napad
+10-91   | Włamanie na szpital / komendę
+10-95   | Osoba aresztowana
+10-96   | Nieautoryzowana obecność
+10-97   | Status
+10-98   | Skradziony
+10-99   | Poszukiwany
+10-100  | Krótka przerwa (crash)
+
+
+================================================================
+  KODY STOPNIA DRUGIEGO (Statusy)
+================================================================
+
+Status  | Znaczenie
+--------|----------------------------------------------------
+Status 1| Rozpoczęcie służby
+Status 2| Przerwa w służbie
+Status 3| Koniec służby
+Status 4| Jednostka wolna
+Status 5| Rozpoczęcie patrolu
+Status 6| Patrol w toku / Powrót do patrolu
+Status 7| Powrót z zatrzymanym / aresztowanym na komendę
+Status 8| Transport aresztowanego do więzienia
+
+
+================================================================
+  KODY STOPNIA TRZECIEGO (Code)
+================================================================
+
+Kod     | Znaczenie
+--------|----------------------------------------------------
+Code 0  | Natychmiastowe wsparcie – zagrożenie życia funkcjonariusza
+Code 1  | Wsparcie bez sygnałów świetlnych i dźwiękowych
+Code 2  | Wsparcie na sygnałach świetlnych (bez dźwiękowych)
+Code 3  | Wsparcie na sygnałach (świetlnych i dźwiękowych)
+Code 4  | Zakończenie czynności / Odwołanie jednostek
+Code 5  | Oznakowane pojazdy mają unikać danej lokalizacji
+CC 5    | Clearing code 5 (odwołanie Code 5)
+Code 6  | Interwencja poza pojazdem / interwencja własna
+Code 7  | Widoczna broń u obywatela
+Code 8  | Odprawa na komendzie
+
+
+================================================================
+  TABELA PRIORYTETÓW (od najwyższego)
+================================================================
+
+  1. 10-38, 10-30, 10-37
+  2. 10-31
+  3. 10-80, 10-35
+  4. 10-91
+  5. 10-71
+  6. 10-90
+  7. 10-78, 10-13b
+  8. Kod 0, 10-13a, Kod 7
+
+
+================================================================
+  KODY ALARMOWE NA MIASTO
+================================================================
+
+KOD ZIELONY:
+  Neutralny, nakładany domyślnie. Brak nieprawidłowości.
+
+KOD ŻÓŁTY:
+  Średnie natężenie przestępczości. Funkcjonariusze są
+  upoważnieni do kontrolowania osób zamaskowanych lub
+  uzbrojonych.
+
+KOD CZERWONY:
+  Duże natężenie przestępczości. Funkcjonariusze mogą
+  przeszukiwać i zatrzymywać osoby z maskami lub bronią.
+  Gwardia Narodowa ma prawo wjazdu na teren miasta
+  i kontrolowania obywateli zamaskowanych lub uzbrojonych.
+
+KOD CZARNY:
+  Bardzo wysokie natężenie przestępczości oraz zagrożenie
+  atakami terrorystycznymi. Funkcjonariusze mogą przeszukiwać
+  i zatrzymywać KAŻDĄ osobę znajdującą się poza domem bez
+  konieczności podawania powodu. Osoby zamaskowane i uzbrojone
+  mogą być spacyfikowane. Gwardia Narodowa ma prawo wjazdu
+  w pojazdach opancerzonych.
+
+
+================================================================
+  MANEWRY DROGOWE
+================================================================
+
+PIT
+  Technika polegająca na spowodowaniu u ściganego pojazdu
+  utraty kontroli. Uderzamy w tylną oś pojazdu, powodując
+  obrócenie go o 180° i zatrzymanie. Pojazd wykonujący manewr
+  zazwyczaj omija cel po obróceniu, lecz możliwe jest też
+  dociśnięcie go do przeszkody terenowej.
+  [Zdjęcie: schemat PIT – patrz oryginał w HTML]
+
+BOX
+  Polega na odcięciu drogi ucieczki pojazdowi stojącemu
+  w miejscu. Nie są potrzebne 4 radiowozy – można używać
+  przeszkód terenowych. WAŻNE: funkcjonariusze wysiadający
+  z pojazdów blokujących z tyłu ustawiają się za radiowozami
+  blokujących z przodu – aby uniknąć ognia krzyżowego.
+  ZAKAZANE jest otaczanie podejrzanego i celowanie ze
+  wszystkich kierunków!
+  [Zdjęcie: schemat BOX – patrz oryginał w HTML]
+
+STRZAŁKA
+  Zajechanie drogi ściganemu z obu stron, tworząc kształt
+  strzałki. Można ją wykonać 2 lub 3 radiowozami np. po
+  manewrze PIT.
+  [Zdjęcie: schemat Strzałki – patrz oryginał w HTML]
+
+RAM
+  U1 wyprzedza pojazd ścigany stając się U0. Następnie U1
+  podjeżdża blisko tylnej osi pojazdu ściganego, zgrywając się
+  z U0, który powoli hamuje – powodując zwalnianie ściganego.
+  Z RAM można przejść do BOX przy większej ilości jednostek.
+  [Zdjęcie: schemat RAM – patrz oryginał w HTML]
+
+NIERUCHOMA BLOKADA DROGOWA
+  Radiowóz spoza pościgu staje na wybranym pasie i zaciąga
+  hamulec ręczny, wymuszając skręt ściganego. RTO na radiu:
+  "Nieruchoma blokada, poprawny pas ruchu."
+  Ważne: podaj który pas, przepuść radiowozy z pościgu,
+  następnie ruszaj.
+  [Zdjęcie: schemat blokady – patrz oryginał w HTML]
+
+
+================================================================
+  HIERARCHIA FRAKCJI STATE
+================================================================
+
+  1. Government
+  2. Federal Investigation Bureau (FIB)
+  3. San Andreas National Guard (SANG)
+  4. Los Santos Police Department (LSPD)
+  5. Los Santos County Sheriff Department (LSCSD)
+  6. Emergency Medical Services (EMS)
+
+
+================================================================
+  MARKI (/mark)
+================================================================
+
+Marki są używane do szybkiego przekazywania informacji wraz
+z lokalizacją. Nie można ich nadużywać – informacje powinny
+być krótkie i zwięzłe.
+
+Wzór poprawnego marka:
+  (frakcja) (wiadomość)
+
+Przykłady:
+  c0
+  LSPD 10-38 FTS
+  LSCSD 10-90 Fleeca
+
+
+================================================================
+  SZKOLENIA I WYDZIAŁY
+================================================================
+
+Typy szkoleń:
+  BASIC / BASIC+  – pozwala zostać pełnoprawnym funkcjonariuszem
+  NEGO / SV       – szkolenie negocjatorskie / Supervisora
+  EAGLE           – szkolenie pilota helikoptera
+  SEU             – szkolenie jednostki pościgowej
+
+Bez danych szkoleń nie można wykonywać czynności, do których
+są wymagane (np. podchodzić do negocjacji bez szkolenia NEG).
+
+Wydziały wewnętrzne LSPD:
+  TD    – Training Division
+  SWAT  – Grupa antyterrorystyczna
+  DTU   – Wydział zajmujący się opaskami GPS
+  AIAD  – Wydział zajmujący się kontrolą funkcjonariuszy
+
+
+================================================================
+  KOMUNIKACJA NA /dep I /f
+================================================================
+
+/dep – główna forma kontaktu ze wszystkimi frakcjami State.
+       Przekazuj tylko ważne informacje lub pytania.
+
+Wzór poprawnej wiadomości na /dep:
+  Do: [Frakcja do Której Wysyłamy]: [Wiadomość]
+
+Przykład:
+  Do SANG: Prosimy o autoryzację na lądowanie na terenie
+           Fortu Zankudo.
+
+/f – frakcyjny. Działa tak samo jak /dep, ale wiadomość
+     trafia tylko do członków TWOJEJ frakcji.
+
+
+================================================================
+  DISPATCH
+================================================================
+
+Dispatch to ważna część służby. Przed wyjazdem na patrol
+lub inną akcję WYMAGANE jest uzupełnienie dispatcha w tablecie.
+
+!! Patrol bez wpisu zostanie wysłany na komendę i ukarany !!
+
+
+================================================================
+  OBOWIĄZKOWE WYPOSAŻENIE FUNKCJONARIUSZA
+================================================================
+
+  - Mundur adekwatny do stopnia i jednostki
+  - Broń służbowa
+  - Amunicja
+  - Kajdanki
+  - Tonfa (pałka policyjna)
+  - Bodycam
+  - Radio
+  - Tazer
+
+Bardzo istotne jest, aby każdy funkcjonariusz posiadał
+potrzebny sprzęt policyjny w trakcie służby!
+
+
+================================================================
+  OPCJONALNY EKWIPUNEK PATROLOWY
+================================================================
+
+  - Aparat policyjny
+  - Broń długa
+  - Dodatkowe magazynki do broni służbowej
+  - Kamizelka kuloodporna
+  - Latarka
+  - Latarka taktyczna do broni
+  - Lornetka
+  - Nóż
+  - Strój saperski
+
+
+================================================================
+  DODATKOWE ZASADY
+================================================================
+
+Obejmują was również zasady regulaminu z:
+  - Napadu na biznes
+  - Napadu na bank
+  - Obrony Cayo Perico
+  - Obrony Fortu Zancudo
+  - Podstawowych zasad Air Drop
+
+
+================================================================
+         LSPD KOMPENDIUM | BASIC + | Kompendium LSPD
+================================================================

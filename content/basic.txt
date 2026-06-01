@@ -1,0 +1,325 @@
+================================================================
+           LOS SANTOS POLICE DEPARTMENT
+                    BASIC
+           Procedura zatrzymania – Kompendium
+================================================================
+                   BY: Kaspa i Mike
+================================================================
+
+
+----------------------------------------------------------------
+KROK 1 – ZAKUCIE I TRANSPORT DO RADIOWOZU
+----------------------------------------------------------------
+
+!! PAMIĘTAJ O CZERWONEJ KROPCE NA BODYCAM !!
+
+Zakuwamy używając kajdanek (przycisk 6 na klawiaturze) osobę
+która popełnia czyny zabronione i mówimy:
+  → "Zakuwam lewa prawa"
+  → "Biorę Pana/Panią pod pachę" (przycisk 7 na klawiaturze)
+
+Przyciskiem 8 możecie przypiąć kogoś do krat:
+  → "Przypinam obywatela do krat"
+
+PAMIĘTAJCIE: zakuwać można od przodu oraz tyłu.
+Po zakuciu podajemy od razu powód zatrzymania.
+
+Przy radiowozie wpisujemy komendę:  /put [krótkie id]
+Mówimy: "Otwieram drzwi, pomagam wsiąść, zapinam pasy."
+
+Prawo Mirandy przedstawiamy podczas transportu na celę lub wcześniej:
+
+  "Masz prawo do zachowania milczenia. Wszystko co powiesz może
+   być i będzie użyte przeciwko tobie w sądzie. Masz prawo do
+   adwokata, jeżeli cię na takowego nie stać, może on być ci
+   zapewniony z urzędu bez dodatkowych kosztów, jeśli jest
+   dostępny. Czy rozumiesz swoje prawa i czy chcesz z któregoś
+   skorzystać?"
+
+1.1  Czy można zakuwać w biegu?  – NIE!
+1.2  Zakuwać można TYLKO z krótką bronią w ręku!
+
+
+----------------------------------------------------------------
+KROK 2 – DOLNY PARKING MISSION ROW
+----------------------------------------------------------------
+
+Przyjeżdżamy na Dolny Parking Mission Row.
+
+Komendą  /pull [krótkie id]  wyciągamy zatrzymanego z radiowozu
+i mówimy:
+  → "Wyciągam Pana/Panią z pojazdu, odpinam pasy,
+     otwieram drzwi, pomagam wysiąść."
+
+
+----------------------------------------------------------------
+KROK 3 – PROWADZENIE NA CELĘ
+----------------------------------------------------------------
+
+Naciskamy 7, mówimy "Biorę Pana/Panią pod pachę" i prowadzimy
+zatrzymanego na celę (drzwi na prawo od tylnego wejścia na
+komendzie MR).
+
+Prawo Mirandy:
+  "Masz prawo do zachowania milczenia. Wszystko co powiesz może
+   być i będzie użyte przeciwko tobie w sądzie. Masz prawo do
+   adwokata, jeśli nie stać Cię na adwokata, może on być
+   zapewniony przez państwo bez kosztów, jeśli jest dostępny.
+   Czy rozumiesz swoje prawa?"
+
+Jeśli odpowiedział NIE lub nie zrozumiał – masz OBOWIĄZEK
+przedstawić Prawo Mirandy jeszcze raz (i tylko raz).
+Prawo Mirandy przedstawiamy maksymalnie 2 razy!
+
+
+----------------------------------------------------------------
+KROK 4 – PRZEDSTAWIENIE SIĘ
+----------------------------------------------------------------
+
+Przedstawiamy się przed wsadzeniem osoby do pojazdu
+(jeśli bezpiecznie) lub na celi:
+
+  "[numer odznaki] [stopień w LSPD] (Imię i Nazwisko)"
+
+Następnie pokazujemy legitymację służbową:
+  G → Frakcyjne → Pokaż Legitymację
+
+
+----------------------------------------------------------------
+KROK 5 – PRZESZUKANIE
+----------------------------------------------------------------
+
+1) Sprawdź dokumenty i licencje:
+   G → Więcej → Przeszukanie → Zobaczyć dokumenty / licencje
+   Sprawdź obywatela w bazie danych oraz na opaskach GPS!
+
+2) Przed przeszukaniem powiedz:
+   "Teraz przeszukamy cię aby zobaczyć czy nie masz czegoś
+    nielegalnego lub czegoś czym mógłbyś zrobić krzywdę mnie
+    bądź innym."
+
+3) Sprawdź kieszenie i plecak:
+   G → Więcej → Przeszukanie → Zobaczyć Ekwipunek
+
+   Uwaga – przedmioty nielegalne:
+   - programator ECU
+   - karty epinefryny / adrenalina
+   - wszelakie defibrylatory (oprócz defibrylator mk2
+     i defibrylator czerwony bez numerów)
+
+   Broń palna przy przeszukaniu:
+   a) Broń GOV/FIB/LSPD/LSCSD/SANG – jeśli nielegalna,
+      czekaj na adwokata lub prokuratora przed wycofaniem.
+   b) Broń legalna (CDWL) + licencja – sprawdź UID, wycofaj
+      dla bezpieczeństwa, NIE dopisuj do zarzutów.
+   c) Legalna broń bez CDWL – wycofaj + dopisz zarzut.
+   d) Zatrzymany używał broni (legalnej lub nie):
+      - wycofaj/odbierz licencję na broń
+      - wycofaj broń
+      - dopisz odpowiedni zarzut z taryfikatora
+
+   Całe przeszukanie musi być nagrywane!
+
+MARIHUANA – przelicznik:
+   Dozwolona ilość:  30 saszetek
+   Krzak → 10 saszetek
+   Nasiono → 30 saszetek
+
+
+----------------------------------------------------------------
+KROK 6 – ZDJĘCIE MASKI
+----------------------------------------------------------------
+
+Gdy zatrzymany nie ma już nic niebezpiecznego:
+  G → Frakcyjne → Zdejmij maskę
+
+!! NIE ODKUWAMY !!
+Po zdjęciu mówimy:
+  "Maska znajduje się w kieszeni / plecaku lub przedmiotach."
+
+
+----------------------------------------------------------------
+KROK 7 – FOTOROBOT (sprawdzenie poszukiwań)
+----------------------------------------------------------------
+
+G → Frakcyjne → Więcej → Fotorobot
+
+System gwiazdek:
+  1 gwiazdka = 10 miesięcy  (minimum 1, maksimum 5)
+  Przykład: 2 gwiazdki = 20 miesięcy + zarzuty z taryfikatora
+
+
+----------------------------------------------------------------
+KROK 8 – TARYFIKATOR LSPD
+----------------------------------------------------------------
+
+Podlicz wszystkie zarzuty według Taryfikatora LSPD.
+Zaznacz pola po prawej stronie, skopiuj paragrafy,
+karę pozbawienia wolności i grzywny.
+Przedstaw zatrzymanemu – tłumacząc skróty po lewej.
+
+
+----------------------------------------------------------------
+KROK 9 – PRZEDSTAWIENIE ZARZUTÓW I ADWOKAT
+----------------------------------------------------------------
+
+Przedstawiamy zarzuty zatrzymanemu.
+Pyta się go czy chce skorzystać z prawa do adwokata.
+
+Wezwanie adwokata:
+  Smartfon → Kontakty → Rząd → wybierz prawnika
+  Komentarz: "Potrzebny adwokat na cele MR / DMV"
+
+Zatrzymany może poprosić o prywatnego adwokata przez
+aplikację "Prawnicy" na telefonie.
+Nie odkuwamy! Wystarczy przypiąć go do otoczenia.
+
+Podział kaucji prywatnego adwokata:
+  90% → Adwokat prywatny
+  10% → Funkcjonariusz prowadzący czynności
+
+Gdy adwokat przyjedzie:
+  - Jedna osoba z patrolu idzie po niego do lobby
+  - ZATRZYMANEGO NIE ZOSTAWIAMY SAMEGO NA CELI!
+  - Przedstawiamy zarzuty i dowody (nagranie bodycam,
+    zdjęcia nielegalnych broni itp.)
+  - Adwokat może zażądać rozmowy na osobności –
+    ALE ZATRZYMANY MUSI BYĆ W KAJDANKACH!
+
+
+----------------------------------------------------------------
+KROK 10 – OPASKA GPS
+----------------------------------------------------------------
+
+Zakładamy gdy zatrzymany nie ma pieniędzy na spłatę grzywny.
+
+Zasady opaski GPS:
+  A. Zakładamy gdy zatrzymany nie ma pieniędzy na grzywnę.
+  B. Zatrzymany ma 72h na spłatę.
+  C. Brak spłaty → poszukiwanie + 50 miesięcy aresztu.
+  D. Nadal wymagamy spłaty grzywny.
+  E. Brak spłaty w kolejnych 72h → powtarzamy od A.
+  F. Ściągamy opaskę dopiero po spłacie całej grzywny.
+  G. Po 3-krotnym niespłaceniu → wzywamy adwokata/prokuratora
+     → sprawa sądowa za unikanie odpowiedzialności karnej.
+
+!! Formułkę powtarzamy DWA RAZY !!
+
+Formułka (czytana zatrzymanemu):
+  "Opaska GPS jest wykonana z Tytanu, nie można jej zniszczyć
+   ani ściągnąć. Na spłatę takowej opaski masz 72h – po
+   upłynięciu tego czasu zostaną nałożone na ciebie poszukiwania
+   i trafisz do więzienia na 50 miesięcy. Sytuacja może się
+   powtórzyć 3 razy, za trzecim razem zostanie założona ci
+   sprawa w sądzie, której kosztami zostaniesz obarczony.
+   Opaskę możesz spłacić u jednego z Funkcjonariuszy
+   z wydziału DTU naszej frakcji."
+
+Komendy RP przy zakładaniu:
+  /me Wyciąga opaskę z plecaka
+  /me podwija prawą / lewą nogawkę zatrzymanego
+  /me Zakłada opaskę na prawą nogę zatrzymanego i ją aktywuje
+  /do Opaska GPS aktywna
+
+Wymagane zdjęcia / dane do opaski GPS:
+  - Zdjęcie /me i /do (z bodycamem z czerwoną kropką)
+  - Dowód osobisty + rysopis + zdjęcie twarzy
+  - Numer telefonu zatrzymanego (screenshot z tabletu)
+  - Imię, Nazwisko, UID zatrzymanego
+  - Data założenia
+  - Powód (paragrafy) + Grzywna ($)
+  Pola w formularzu: Adwokat / Prokurator / Kaucja / Rejestr /
+                     Rozprawa
+
+
+----------------------------------------------------------------
+KROK 11 – NADANIE POSZUKIWANIA
+----------------------------------------------------------------
+
+Jeżeli zatrzymany nie ma poszukiwania – nadajemy:
+  G → Frakcyjne → Ogłoszenie poszukiwania
+
+Gwiazdki dobieramy do wyroku:
+  Np. 30 miesięcy = 3 gwiazdki
+  Jeśli ma już 2 gwiazdki a wsadzasz go na 30 mies. → 3 gwiazdki
+
+W powodzie poszukiwania i aresztowania dopisujemy:
+  +GPS      – jeśli założono opaskę GPS
+  A         – był adwokat
+  BA        – nie było adwokata
+  P         – był prokurator
+  BP        – nie było prokuratora
+  BAP       – nie było nikogo
+
+  Przykład: NS.1 W.5 W.9 +GPS BA (P)
+
+
+----------------------------------------------------------------
+KROK 12 – GRZYWNA
+----------------------------------------------------------------
+
+Jeżeli zatrzymany ma pieniądze i chce zapłacić:
+  G → Frakcyjne → Więcej → Wypisać Grzywnę
+
+Jeśli nie ma wystarczającej kwoty → zakładamy opaskę GPS.
+
+
+----------------------------------------------------------------
+KROK 13 – ARESZTOWANIE I WYSŁANIE DO WIĘZIENIA
+----------------------------------------------------------------
+
+G → Frakcyjne → Aresztuj
+Wpisz artykuły z taryfikatora. Wypisz ilość miesięcy.
+
+Limity:
+  Funkcjonariusz może wystawić maks. 50 miesięcy.
+  Powyżej 50 mies. → wezwij prokuratora:
+    /dep DO GOV prokurator potrzebny na cele MR
+
+Przelicznik kaucji:
+  1 miesiąc = 2 000 $
+  Przykład: 20 miesięcy → 40 000 $
+  Wyrok 45-50 miesięcy → zawsze 125 000 $
+  (jeśli taryfikator dopuszcza kaucję)
+
+KAUCJA:
+  Jeżeli taryfikator ma "kaucja: TAK" → zawsze dajemy kaucję!
+  Jeżeli "kaucja: NIE" → nie zaznaczamy opcji kaucji.
+
+Rejestr Karny tworzymy tylko gdy taryfikator (STATE) nakazuje.
+
+Po wypełnieniu druczku możesz życzyć zatrzymanemu
+miłej odsiadki.
+
+
+----------------------------------------------------------------
+BONUS – KONTROLA DROGOWA
+----------------------------------------------------------------
+
+!! NIE MA CZEGOŚ TAKIEGO JAK RUTYNOWA KONTROLA !!
+
+1.  Włącz sygnały świetlne i dźwiękowe.
+2.  Przez megafon: "Zatrzymaj pojazd na poboczu."
+3.  Ustaw się pod kątem 45° za zatrzymanym pojazdem.
+4.  Przez megafon: "Zgaś silnik i pozostań w pojeździe."
+5.  Wyjdź z radiowozu (taser pod ręką). Podejdź pod tylną oś,
+    każ wysiąść, zrobić 2 kroki ku masce, odwrócić się twarzą.
+6.  Okaż legitymację, przedstaw się, podaj powód zatrzymania.
+7.  Poproś o dowód osobisty oraz licencje:
+      Drive D  – samochód osobowy
+      Drive M  – motocykl
+      CDL A    – ciągnik siodłowy
+      CDL B    – ciężarówka / pickup
+8.  Poinformuj żeby wsiadł i nie odjeżdżał.
+    Wróć do radiowozu i sprawdź w bazie danych.
+9.  Wyjdź, poproś o ustawienie się we wskazanym miejscu.
+10. W zależności od sytuacji: mandat lub pouczenie.
+    G → Frakcyjne → Wypisz mandat
+11. Jeśli wszystko się zgadza – pozwól odjechać
+    po zgaszeniu sygnalizacji.
+12. Pojazd transportowy:
+    G → Frakcyjne → Sprawdź transport
+    (klikaj gwiazdki na dokumencie transportowym)
+
+
+

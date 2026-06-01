@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 220 44% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 44% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 44% 11%;
+    --primary: 218 80% 30%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 215 28% 92%;
+    --secondary-foreground: 220 44% 11%;
+    --muted: 215 24% 93%;
+    --muted-foreground: 215 16% 38%;
+    --accent: 201 92% 58%;
+    --accent-foreground: 220 44% 11%;
+    --destructive: 0 80% 56%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 214 24% 86%;
+    --input: 214 24% 86%;
+    --ring: 201 92% 58%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 220 55% 7%;
+    --foreground: 214 32% 96%;
+    --card: 219 49% 11%;
+    --card-foreground: 214 32% 96%;
+    --popover: 219 49% 11%;
+    --popover-foreground: 214 32% 96%;
+    --primary: 212 100% 54%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 217 38% 18%;
+    --secondary-foreground: 214 32% 96%;
+    --muted: 217 36% 17%;
+    --muted-foreground: 215 18% 70%;
+    --accent: 195 95% 60%;
+    --accent-foreground: 220 55% 7%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 217 33% 23%;
+    --input: 217 33% 23%;
+    --ring: 195 95% 60%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  ::selection {
+    background: hsl(var(--accent) / 0.32);
+  }
+}
+
+@layer components {
+  .police-grid {
+    background-image:
+      linear-gradient(rgba(58, 191, 248, 0.08) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(58, 191, 248, 0.08) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+
+  .glass-panel {
+    @apply border border-white/10 bg-white/75 shadow-panel backdrop-blur-xl dark:bg-card/78;
+  }
+}
